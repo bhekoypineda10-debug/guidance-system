@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "gms_state": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
